@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /Other%20versions/
+Disallow: /Other versions/
+
+Sitemap: https://alanbennyofficial.github.io/sitemap.xml
